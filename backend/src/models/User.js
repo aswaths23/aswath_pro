@@ -14,7 +14,7 @@ const userSchema = new mongoose.Schema(
     password: { type: String, required: true, minlength: 6, select: false },
     role: {
       type: String,
-      enum: ['client', 'freelancer'],
+      enum: ['client', 'freelancer', 'admin'],
       required: true,
     },
     bio: { type: String, default: '' },

@@ -15,6 +15,7 @@ import FreelancerDashboard from './pages/FreelancerDashboard';
 import FreelancerProfilePage from './pages/FreelancerProfilePage';
 import ProjectDetailsPage from './pages/ProjectDetailsPage';
 import MyApplicationsPage from './pages/MyApplicationsPage';
+import AdminDashboard from './pages/AdminDashboard';
 
 function ComingSoon({ title }) {
   return (
@@ -87,6 +88,14 @@ export default function App() {
                 element={
                   <ProtectedRoute allowedRoles={['client']}>
                     <ManageProjectsPage />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/admin/dashboard"
+                element={
+                  <ProtectedRoute allowedRoles={['admin']}>
+                    <AdminDashboard />
                   </ProtectedRoute>
                 }
               />

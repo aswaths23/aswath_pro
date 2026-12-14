@@ -15,7 +15,11 @@ export default function Navbar() {
   };
 
   const dashboardPath =
-    user?.role === 'client' ? '/client/dashboard' : '/freelancer/dashboard';
+    user?.role === 'admin'
+      ? '/admin/dashboard'
+      : user?.role === 'client'
+        ? '/client/dashboard'
+        : '/freelancer/dashboard';
 
   return (
     <header className="navbar">

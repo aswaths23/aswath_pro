@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WorkBridge — Freelance Marketplace (MERN Stack)
 
 A full-stack freelance marketplace connecting clients with freelancers (a simplified Upwork clone), built with MongoDB, Express.js, React.js, and Node.js.
@@ -53,3 +54,6 @@ npm.cmd run dev
 cd frontend
 npm.cmd run build
 ```
+=======
+# aswath_pro
+>>>>>>> 73d878ab7dd7ea0322c1f440f7fb9981fc22d06f

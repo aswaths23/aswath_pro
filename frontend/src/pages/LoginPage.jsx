@@ -29,7 +29,11 @@ export default function LoginPage() {
         password: form.password,
       });
       navigate(
-        user.role === 'client' ? '/client/dashboard' : '/freelancer/dashboard'
+        user.role === 'admin'
+          ? '/admin/dashboard'
+          : user.role === 'client'
+            ? '/client/dashboard'
+            : '/freelancer/dashboard'
       );
     } catch (err) {
       setError(
